@@ -1,8 +1,33 @@
 # Chirag Singhal
 
-Software Engineering Specialist at **TCS**, based in India. I build web tools, browser extensions, and developer tooling, with a particular interest in practical AI-assisted software development.
+**I build useful web products and contribute fixes to open-source developer tools.**
 
-[Oriz](https://oriz.in) · [GitHub](https://github.com/chirag127) · [LinkedIn](https://www.linkedin.com/in/chirag127/) · [Email](mailto:chirag@oriz.in)
+Software Engineering Specialist at **TCS**, based in India. My work spans web applications, browser extensions, and AI-assisted developer tooling—from building Oriz to contributing changes merged by upstream maintainers.
+
+**Hiring or looking for a collaborator?** [Arrange an interview](mailto:hi@chirag127.com?subject=Interview%20opportunity) · [Discuss an open-source collaboration](mailto:hi@chirag127.com?subject=Open-source%20collaboration) · [Visit my portfolio — chirag127.com](https://chirag127.com)
+
+Send me the role or project, the problem you want solved, and a few suitable times to talk.
+
+## Selected contributions merged upstream
+
+| Project | Contribution | Evidence |
+| --- | --- | --- |
+| OmniRoute | Added encrypted remote configuration sync through GitHub or rclone. | [Merged PR #20425](https://github.com/cheaper-inference/OmniRoute/pull/20425) |
+| career-ops | Fixed handling of canonical incomplete-board markers in scans. | [Merged PR #10367](https://github.com/career-ops-hq/career-ops/pull/10367) |
+| career-ops | Improved reporting of incomplete assistant responses in the web app. | [Merged PR #10357](https://github.com/career-ops-hq/career-ops/pull/10357) |
+
+These are contributions to existing projects, not claims of authorship of those projects. The linked pull requests show the changes and review history.
+
+## Find me online
+
+- **Personal website:** [chirag127.com](https://chirag127.com)
+- **Oriz:** [oriz.in](https://oriz.in)
+- **GitHub:** [@chirag127](https://github.com/chirag127)
+- **LinkedIn:** [linkedin.com/in/chirag127](https://www.linkedin.com/in/chirag127/)
+- **X / Twitter:** [@singhal127](https://x.com/singhal127)
+- **Buy Me a Coffee:** [buymeacoffee.com/chirag127](https://buymeacoffee.com/chirag127)
+- **Personal email:** [hi@chirag127.com](mailto:hi@chirag127.com)
+- **Oriz email:** [chirag@oriz.in](mailto:chirag@oriz.in)
 
 ## What I'm working on
 
@@ -41,8 +66,10 @@ I choose tools for the task rather than forcing every project onto the same stac
 - **Clear project boundaries.** Keep implementation and documentation with the repository that owns them.
 - **Respect upstream work.** Distinguish original projects from forks and contributions, and preserve each project's license and attribution.
 
-## Let's collaborate
+## Let's build something useful
 
-I'm interested in developer tools, useful web applications, browser extensions, public-interest data, and reliable AI-assisted workflows.
+- **Hiring:** [Email hi@chirag127.com to arrange an interview](mailto:hi@chirag127.com?subject=Interview%20opportunity). I'm interested in roles building web products, developer tools, and reliable automation.
+- **Open-source maintainers:** [Discuss a contribution or ongoing collaboration](mailto:hi@chirag127.com?subject=Open-source%20collaboration). Start with a scoped issue and reviewable pull request; repository access should follow your project's trust and review process.
+- **Oriz:** [Contact chirag@oriz.in](mailto:chirag@oriz.in) about the tools, content, or a project idea.
 
-Explore the repositories above, open an issue in the relevant project, or reach me through [LinkedIn](https://www.linkedin.com/in/chirag127/) or [email](mailto:chirag@oriz.in).
+Prefer a professional introduction? [Connect on LinkedIn — chirag127](https://www.linkedin.com/in/chirag127/).
