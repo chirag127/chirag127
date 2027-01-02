@@ -1,10 +1,12 @@
 # Chirag Singhal
 
-**I build useful web products and contribute fixes to open-source developer tools.**
+**Software Engineer | Full-Stack Applications, Applied AI & SAP CPQ**
 
-Software Engineering Specialist at **TCS**, based in India. My work spans web applications, browser extensions, and AI-assisted developer tooling—from building Oriz to contributing changes merged by upstream maintainers.
+I build full-stack and AI-powered applications.
 
-**Hiring or looking for a collaborator?** [Arrange an interview](mailto:hi@chirag127.com?subject=Interview%20opportunity) · [Discuss an open-source collaboration](mailto:hi@chirag127.com?subject=Open-source%20collaboration) · [Visit my portfolio — chirag127.com](https://chirag127.com)
+Software Engineer at **Tata Consultancy Services (TCS)**, based in India. My professional work spans SAP CPQ and Lead-to-Cash workflows, Python automation, full-stack applications, and API integrations. My projects include Oriz, chirag127.com, OMP Live, and LDC, alongside browser tools and contributions merged by upstream maintainers.
+
+**Hiring or looking for a collaborator?** [Connect on LinkedIn to discuss a role](https://www.linkedin.com/in/chirag127/) · [Discuss an open-source collaboration](mailto:hi@chirag127.com?subject=Open-source%20collaboration) · [Visit my portfolio — chirag127.com](https://chirag127.com)
 
 Send me the role or project, the problem you want solved, and a few suitable times to talk.
 
@@ -31,7 +33,10 @@ These are contributions to existing projects, not claims of authorship of those 
 
 ## What I'm working on
 
-- **Oriz:** web applications, tools, and reference content, organized around a shared site and reusable components.
+- **Oriz:** web interfaces, browser tools, and data applications built with Astro, React, TypeScript, and Cloudflare Workers, with reusable UI packages.
+- **chirag127.com — Personal Platform & Knowledge Hub:** career information, searchable project and contribution directories, a media library, personal interests, and activity dashboards based on saved snapshots.
+- **OMP Live:** a provider-neutral voice extension with transport cancellation, timeouts, frame-size and backpressure limits, and simulated socket and controller regression tests.
+- **LDC — Portfolio Analytics & Research Workspace:** a portfolio dashboard for unofficial LenDenClub research, with accessible charts and tables, snapshot reconciliation, cash-flow analysis, and a local Python/SQLite bridge.
 - **AI coding tools:** Oh My Pi extensions, scoped parallel agents, MCP integrations, and regression checks that make automation easier to verify.
 - **Browser tools:** userscripts and extensions for focused, everyday browsing tasks.
 - **Engineering workflows:** clearer repository ownership, reusable checks, and smaller, independently reviewable changes.
@@ -40,7 +45,10 @@ These are contributions to existing projects, not claims of authorship of those 
 
 | Project | Focus |
 | --- | --- |
-| [Oriz site](https://github.com/chirag127/oriz-site) | Home site and umbrella repository for the Oriz family. |
+| [Oriz](https://github.com/chirag127/oriz-site) | Web interfaces, browser tools, data applications, and reusable UI packages. |
+| [chirag127.com — Personal Platform & Knowledge Hub](https://chirag127.com/) | Professional experience, projects, contributions, personal interests, and recorded activity in one searchable platform. |
+| [OMP Live](https://github.com/chirag127/omp-live) | Provider-neutral voice extension with bounded transport behavior and regression coverage. |
+| [LDC — Portfolio Analytics & Research Workspace](https://github.com/chirag127/ldc) | Unofficial LenDenClub research dashboard with snapshot imports, reconciliation, cash-flow analysis, and local research integrations. |
 | [OMP extensions](https://github.com/chirag127/omp-extensions) | Independent extensions for Oh My Pi, including live text and voice-coding tools. |
 | [Userscripts](https://github.com/chirag127/userscripts) | Browser enhancements for Tampermonkey and compatible userscript managers. |
 | [Browser extensions](https://github.com/chirag127/browser-extensions) | Collection of independently maintained browser-extension projects. |
@@ -68,8 +76,8 @@ I choose tools for the task rather than forcing every project onto the same stac
 
 ## Let's build something useful
 
-- **Hiring:** [Email hi@chirag127.com to arrange an interview](mailto:hi@chirag127.com?subject=Interview%20opportunity). I'm interested in roles building web products, developer tools, and reliable automation.
+- **Hiring:** [Connect on LinkedIn to discuss a role or arrange an interview](https://www.linkedin.com/in/chirag127/). I'm interested in roles building full-stack applications, AI-powered products, developer tools, and reliable automation. [Email hi@chirag127.com](mailto:hi@chirag127.com?subject=Interview%20opportunity) is also available.
 - **Open-source maintainers:** [Discuss a contribution or ongoing collaboration](mailto:hi@chirag127.com?subject=Open-source%20collaboration). Start with a scoped issue and reviewable pull request; repository access should follow your project's trust and review process.
 - **Oriz:** [Contact chirag@oriz.in](mailto:chirag@oriz.in) about the tools, content, or a project idea.
 
-Prefer a professional introduction? [Connect on LinkedIn — chirag127](https://www.linkedin.com/in/chirag127/).
+For professional introductions and hiring conversations, [LinkedIn — chirag127](https://www.linkedin.com/in/chirag127/) is the best place to start.
